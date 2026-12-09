@@ -1,0 +1,16 @@
+
+[project]
+name = "stable-diffusion-generator"
+version = "1.0.0"
+description = "Text to image generation using Stable Diffusion and Gradio"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "torch",
+    "diffusers",
+    "transformers",
+    "accelerate",
+    "safetensors",
+    "gradio"
+]
